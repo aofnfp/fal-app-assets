@@ -1,6 +1,6 @@
-.env
 __pycache__/
 *.pyc
 .DS_Store
 node_modules/
 temp_interactive_push.bat
+config.bat
