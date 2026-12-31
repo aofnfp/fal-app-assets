@@ -23,8 +23,6 @@ from pathlib import Path
 
 try:
     import fal_client
-import utils.transport
-import utils.session
 except ImportError:
     print("Error: fal_client not installed. Run: pip install fal_client --break-system-packages")
     sys.exit(1)
